@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-22T00:00:00+02:00",
+  "alerts": [
+    {
+      "id": "m2-early-closure-2026-11",
+      "lines": ["M2"],
+      "severity": "planned_work",
+      "title": {
+        "en": "Early Closure: Anthoupoli – Sepolia (after 21:40)",
+        "el": "Πρόωρο Κλείσιμο: Ανθούπολη – Σεπόλια (μετά τις 21:40)"
+      },
+      "summary": {
+        "en": "Sun–Thu from Nov 15, 2026: due to rail replacement works, Anthoupoli, Peristeri, Aghios Antonios and Sepolia close at 21:40. Trains run Attiki–Elliniko only; bus X26 connects Omonia–Anthoupoli.",
+        "el": "Κυρ–Πέμ από 15 Νοεμβρίου 2026: λόγω εργασιών αντικατάστασης σιδηροτροχιάς, οι σταθμοί Ανθούπολη, Περιστέρι, Άγιος Αντώνιος και Σεπόλια κλείνουν στις 21:40. Οι συρμοί κινούνται μόνο μεταξύ Αττική και Ελληνικό· η λεωφορειακή γραμμή Χ26 συνδέει Ομόνοια–Ανθούπολη."
+      },
+      "affected_stations": ["anthoupoli", "peristeri", "agios-antonios", "sepolia"],
+      "schedule": {
+        "days": ["SUN", "MON", "TUE", "WED", "THU"],
+        "start_time": "21:40"
+      },
+      "effects": [
+        { "type": "last_departure", "line": "M2", "station": "anthoupoli", "direction": 0, "time": "21:36", "basis": "official" },
+        { "type": "last_departure", "line": "M2", "station": "peristeri", "direction": 0, "time": "21:37", "basis": "official" },
+        { "type": "last_departure", "line": "M2", "station": "agios-antonios", "direction": 0, "time": "21:38", "basis": "official" },
+        { "type": "last_departure", "line": "M2", "station": "sepolia", "direction": 0, "time": "21:40", "basis": "official" },
+        { "type": "last_departure", "line": "M2", "station": "sepolia", "direction": 1, "time": "21:49", "basis": "official" },
+        { "type": "last_departure", "line": "M2", "station": "agios-antonios", "direction": 1, "time": "21:52", "basis": "official" },
+        { "type": "last_departure", "line": "M2", "station": "peristeri", "direction": 1, "time": "21:53", "basis": "official" },
+        { "type": "truncate", "line": "M2", "station": "elliniko", "direction": 1, "time": "21:22", "terminus": "attiki", "basis": "official" },
+        { "type": "truncate", "line": "M2", "station": "argyroupoli", "direction": 1, "time": "21:23", "terminus": "attiki", "basis": "derived" },
+        { "type": "truncate", "line": "M2", "station": "alimos", "direction": 1, "time": "21:26", "terminus": "attiki", "basis": "derived" },
+        { "type": "truncate", "line": "M2", "station": "ilioupoli", "direction": 1, "time": "21:28", "terminus": "attiki", "basis": "derived" },
+        { "type": "truncate", "line": "M2", "station": "agios-dimitrios", "direction": 1, "time": "21:29", "terminus": "attiki", "basis": "derived" },
+        { "type": "truncate", "line": "M2", "station": "dafni", "direction": 1, "time": "21:31", "terminus": "attiki", "basis": "derived" },
+        { "type": "truncate", "line": "M2", "station": "agios-ioannis", "direction": 1, "time": "21:33", "terminus": "attiki", "basis": "derived" },
+        { "type": "truncate", "line": "M2", "station": "neos-kosmos", "direction": 1, "time": "21:34", "terminus": "attiki", "basis": "derived" },
+        { "type": "truncate", "line": "M2", "station": "syngrou-fix", "direction": 1, "time": "21:36", "terminus": "attiki", "basis": "derived" },
+        { "type": "truncate", "line": "M2", "station": "akropoli", "direction": 1, "time": "21:37", "terminus": "attiki", "basis": "derived" },
+        { "type": "truncate", "line": "M2", "station": "syntagma", "direction": 1, "time": "21:40", "terminus": "attiki", "basis": "official" },
+        { "type": "truncate", "line": "M2", "station": "panepistimio", "direction": 1, "time": "21:42", "terminus": "attiki", "basis": "derived" },
+        { "type": "truncate", "line": "M2", "station": "omonia", "direction": 1, "time": "21:43", "terminus": "attiki", "basis": "derived" },
+        { "type": "truncate", "line": "M2", "station": "metaxourgeio", "direction": 1, "time": "21:45", "terminus": "attiki", "basis": "derived" },
+        { "type": "truncate", "line": "M2", "station": "larissa-station", "direction": 1, "time": "21:46", "terminus": "attiki", "basis": "derived" },
+        { "type": "truncate", "line": "M2", "station": "attiki", "direction": 1, "time": "21:48", "terminus": "attiki", "basis": "derived" }
+      ],
+      "active_from": "2026-11-15T00:00:00+02:00",
+      "active": true,
+      "source_url": "https://www.stasy.gr/en/timetables/line-2/"
+    }
+  ]
+}
